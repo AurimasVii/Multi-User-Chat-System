@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.SplitMenuButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane fx:id="mainScreen" prefHeight="600.0" prefWidth="800.0" style="-fx-background-color: rgb(34, 58, 97);" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.chat_system.HelloController">
+   <children>
+      <Text fill="WHITE" layoutX="206.0" layoutY="63.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Hello, welcome to the chat-system!" wrappingWidth="388.13671875">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Text>
+      <Text fill="#fffefe" layoutX="39.0" layoutY="124.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Please enter your username:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Text>
+      <TextField fx:id="userName" layoutX="300.0" layoutY="97.0" prefHeight="39.0" prefWidth="275.0">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </TextField>
+      <Button  onAction="#handleLogin" layoutX="529.0" layoutY="150.0" mnemonicParsing="false" text="Login" />
+      <AnchorPane fx:id="roomSelect" layoutX="39.0" layoutY="269.0" prefHeight="123.0" prefWidth="630.0">
+         <children>
+            <Text fill="WHITE" layoutY="48.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Select the room you want to join, or create a new one:">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Text>
+            <SplitMenuButton fx:id="roomChoice" layoutX="448.0" layoutY="30.0" mnemonicParsing="false" text="Rooms">
+              <items>
+                <MenuItem mnemonicParsing="false" text="Action 1" />
+                <MenuItem mnemonicParsing="false" text="Action 2" />
+              </items>
+            </SplitMenuButton>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

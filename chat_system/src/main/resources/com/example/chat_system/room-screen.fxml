@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane fx:controller="com.example.chat_system.ChatRoomController" prefHeight="600.0" prefWidth="800.0" style="-fx-background-color: rgb(34, 58, 97);" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Text fill="WHITE" layoutX="246.0" layoutY="60.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Room name:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Text>
+      <Label fx:id="roomName" layoutX="385.0" layoutY="39.0" prefHeight="27.0" prefWidth="283.0" text="Label" textFill="WHITE">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <ListView fx:id="messageList" layoutX="18.0" layoutY="81.0" opacity="0.6" prefHeight="401.0" prefWidth="765.0" />
+      <Text fill="WHITE" layoutX="55.0" layoutY="541.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Enter your message:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Text>
+      <Text fill="WHITE" layoutX="18.0" layoutY="36.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Your username:">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <Label fx:id="userName" layoutX="135.0" layoutY="20.0" prefHeight="20.0" prefWidth="251.0" text="Label" textFill="WHITE">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="messageInput" layoutX="246.0" layoutY="522.0" prefHeight="25.0" prefWidth="352.0">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </TextField>
+   </children>
+</AnchorPane>
